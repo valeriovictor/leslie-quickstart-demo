@@ -1,0 +1,7 @@
+# .leslie/profiles/read-only.yaml — the Trigger's permission grant (PRD §4.3):
+# a tool allowlist plus the NAMES of secrets injected after the universal env scrub.
+allowlist:
+  - "Read"
+  - "Grep"
+  - "Glob"
+secrets: []

@@ -1,0 +1,18 @@
+# The build stage's grant: repo work + push/PR as the acting agent's App.
+# push: true injects GITHUB_TOKEN minted from that App on this repo.
+allowlist:
+  - Read
+  - Grep
+  - Glob
+  - Edit
+  - Write
+  - "Bash(git:*)"
+  - "Bash(gh pr create:*)"
+  - "Bash(gh pr view:*)"
+  - "Bash(npm:*)"
+  - "Bash(cd:*)"
+secrets: []
+push: true
+# The toolchain (node, npm, gh) — granted explicitly, like everything else a Run receives.
+path:
+  - /opt/homebrew/bin

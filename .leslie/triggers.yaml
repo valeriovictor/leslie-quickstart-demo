@@ -1,0 +1,21 @@
+# .leslie/triggers.yaml — ORDERED list of Triggers; order IS selection
+# precedence (later-listed downstream stages win — PRD §4.3). A pipeline is
+# chained Triggers: add stages by adding entries whose outcomes point at the
+# next watch label. Scaffolded by leslie init; the build stage added by hand.
+- label: "state:draft"
+  agent: "planner"
+  workspace: "issue"
+  harness: "claude-code"
+  model: "claude-haiku-4-5"
+  profile: "read-only"
+  outcomes:
+    planned: { to: "state:build" }
+- label: "state:build"
+  agent: "coder"
+  workspace: "branch"
+  harness: "claude-code"
+  model: "claude-sonnet-5"
+  profile: "build"
+  outcomes:
+    built:   { to: "state:done" }
+    blocked: { park: true }
