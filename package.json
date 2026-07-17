@@ -1,0 +1,11 @@
+{
+  "name": "tiny-todo",
+  "version": "0.1.0",
+  "description": "A tiny todo-list CLI — the demo project supervised by Leslie in the quickstart guide",
+  "type": "module",
+  "bin": { "tiny-todo": "src/cli.js" },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}
