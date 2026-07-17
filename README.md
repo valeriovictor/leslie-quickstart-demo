@@ -8,5 +8,6 @@ Leslie daemon supervises the agents that advance them.
 ```bash
 node src/cli.js add "write the quickstart"
 node src/cli.js list
+node src/cli.js list --json
 npm test
 ```
