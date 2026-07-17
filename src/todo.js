@@ -22,6 +22,14 @@ export function completeTodo(todos, id) {
   return todos.map((t) => (t.id === id ? { ...t, done: true } : t));
 }
 
+export function clearCompleted(todos) {
+  return todos.filter((t) => !t.done);
+}
+
+export function clearAll() {
+  return [];
+}
+
 export function formatList(todos) {
   if (todos.length === 0) return "nothing to do";
   return todos.map((t) => `${t.done ? "[x]" : "[ ]"} #${t.id} ${t.text}`).join("\n");
