@@ -1,0 +1,8 @@
+# Probe grant for the MCP check stage: the mcp__ rules ride the same allowlist
+# as every other permission rule (doc 8's verification).
+allowlist:
+  - Read
+  - mcp__everything
+secrets: []
+path:
+  - /opt/homebrew/bin

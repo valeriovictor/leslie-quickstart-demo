@@ -19,3 +19,11 @@
   outcomes:
     built:   { to: "state:done" }
     blocked: { park: true }
+- label: "state:mcp-check"
+  agent: "mcp-probe"
+  workspace: "branch"
+  harness: "claude-code"
+  model: "claude-haiku-4-5"
+  profile: "mcp-probe"
+  outcomes:
+    checked: { to: "state:done" }
